@@ -1,0 +1,770 @@
+{
+  "id": "ai",
+  "siteName": "나두 신호등 · AI툴",
+  "siteShort": "AI툴 신호등",
+  "siteUrl": "https://nadoo-traffic-ai.vercel.app",
+  "counterNamespace": "nadoo-traffic-ai",
+  "topicKo": "자동차",
+  "tagline": "AI 툴 유튜브를 AI가 읽고 정리하는 영상 요약 매체",
+  "description": "국내외 AI 툴·생성형 AI·업무 자동화 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.",
+  "seoKeywords": [
+    "AI 툴 추천",
+    "챗GPT 활용",
+    "생성형 AI",
+    "AI 자동화",
+    "AI 뉴스",
+    "AI 영상 요약",
+    "나두"
+  ],
+  "tagLabel": "툴",
+  "tagHint": "AI 툴·모델 이름 (예: ChatGPT, Claude, Gemini, Cursor, n8n, Midjourney)",
+  "promptTopic": "AI 툴(생성형 AI, 챗봇, 이미지·영상 생성, 코딩 도우미, 업무 자동화, AI 업계 뉴스)",
+  "searchQueries": [],
+  "limits": {
+    "lookbackHours": 72,
+    "minViews": 300,
+    "maxPerRun": 5,
+    "dailyCap": 50,
+    "videoFallbackPerRun": 2,
+    "videoFallbackPerDay": 13,
+    "videoMaxMinutes": 60,
+    "videoClipSeconds": 300,
+    "transcriptMaxChars": 30000,
+    "retentionDays": 30,
+    "maxItems": 3000,
+    "chunkSize": 40,
+    "rewritePerRun": 10,
+    "briefingHourKST": 21,
+    "briefingKeep": 90
+  },
+  "channels": [
+    {
+      "id": "UCfJT_eYDTmDE-ovKaxVE1ig",
+      "name": "Kevin Stratvert",
+      "lang": "en"
+    },
+    {
+      "id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "name": "OpenAI",
+      "lang": "en"
+    },
+    {
+      "id": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "name": "IBM Technology",
+      "lang": "en"
+    },
+    {
+      "id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "name": "Nate Herk | AI Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "name": "Liam Ottley",
+      "lang": "en"
+    },
+    {
+      "id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "name": "AI Search",
+      "lang": "en"
+    },
+    {
+      "id": "UCQNE2JmbasNYbjGAcuBiRRg",
+      "name": "조코딩 JoCoding",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+      "name": "The AI Daily Brief: Artificial Intelligence News",
+      "lang": "en"
+    },
+    {
+      "id": "UCSLrpBAzr-ROVGHQ5EmxnUg",
+      "name": "코딩애플",
+      "lang": "ko"
+    },
+    {
+      "id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "name": "Sabrina Ramonov 🍄",
+      "lang": "en"
+    },
+    {
+      "id": "UCINkul2kgQYqt4GuD-352DQ",
+      "name": "Derek Cheung | AI Agents Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UCFqXmQ56-Gp1rIKa-GoAJvQ",
+      "name": "Andy Stapleton",
+      "lang": "en"
+    },
+    {
+      "id": "UCwSozl89jl2zUDzQ4jGJD3g",
+      "name": "Skill Leap AI",
+      "lang": "en"
+    },
+    {
+      "id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "name": "AI News & Strategy Daily | Nate B Jones",
+      "lang": "en"
+    },
+    {
+      "id": "UC3KK7ENB_ierAXvrxVNnbZQ",
+      "name": "Ben AI",
+      "lang": "en"
+    },
+    {
+      "id": "UCpM_g95uzZ_OyhgukvrbbiQ",
+      "name": "Helena Liu",
+      "lang": "en"
+    },
+    {
+      "id": "UCZmZy30TB8ZCPqR_vwi5Zew",
+      "name": "AI Outlet",
+      "lang": "en"
+    },
+    {
+      "id": "UCf9yTGvaf5HL8CCPxIanENg",
+      "name": "알린 ALINN",
+      "lang": "ko"
+    },
+    {
+      "id": "UCfBvs0ZJdTA43NQrnI9imGA",
+      "name": "코딩알려주는누나",
+      "lang": "ko"
+    },
+    {
+      "id": "UCdLZ0MsYS4hmqFgOYCB6C9w",
+      "name": "CONNECT AI LAB",
+      "lang": "en"
+    },
+    {
+      "id": "UCk_xkR8ORNwtMkaffvYArGA",
+      "name": "디자인하는AI",
+      "lang": "ko"
+    },
+    {
+      "id": "UC4FK5DEcMLB3CyJcbJfZEJA",
+      "name": "Nick Puru | AI Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UCDZfn935vwaahDabsfylfIQ",
+      "name": "AI 뉴스",
+      "lang": "ko"
+    },
+    {
+      "id": "UCxZ2AlaT0hOmxzZVbF_j_Sw",
+      "name": "코드팩토리",
+      "lang": "ko"
+    },
+    {
+      "id": "UCIkU9Fe0OccRmqBMXRm1Q7A",
+      "name": "AI Agents Podcast",
+      "lang": "en"
+    },
+    {
+      "id": "UCnARfZ_wnjI7VKPyasjJDlg",
+      "name": "AI뉴스",
+      "lang": "ko"
+    },
+    {
+      "id": "UCi93jjqapLZSOSbLnLCap0A",
+      "name": "Maverick Maltin | ChatGPT, Claude, & AI",
+      "lang": "en"
+    },
+    {
+      "id": "UCztt42h03X49HFRGW9--Bhg",
+      "name": "AI 겸임교수 이종범 ",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKdKdx5-eLZUmAgsdvxkKiA",
+      "name": "양실장의 바이브코딩대학",
+      "lang": "ko"
+    },
+    {
+      "id": "UCDq9_N34UnlMSlFB4kWE15w",
+      "name": "이동훈의 루트AI",
+      "lang": "ko"
+    },
+    {
+      "id": "UCRlR4qOz45kwqxmyZpyZKAA",
+      "name": "부코드, AI 활용해서 투자하기",
+      "lang": "ko"
+    },
+    {
+      "id": "UCWOyWT0vXHyEwOhfwvilwgg",
+      "name": "AI 전문강사 이도혜 | 챗GPT강사",
+      "lang": "ko"
+    },
+    {
+      "id": "UClU3ytHf8pOvMW_3NeGsLfw",
+      "name": "AI 활용 콘텐츠 제작 및 마케팅 | 사직인생",
+      "lang": "ko"
+    },
+    {
+      "id": "UCAn_O9LRbfPc2cWXSg3hbFA",
+      "name": "제이의 AI 도서관",
+      "lang": "ko"
+    },
+    {
+      "id": "UCWRWkyubH0HCnjLsXoCCLzQ",
+      "name": "회사 업무 AI 자동화 | 라핀",
+      "lang": "ko"
+    },
+    {
+      "id": "UCiiUQuKEqhZ1g15EglqnHHg",
+      "name": "배움의 달인 (AI·자동화)",
+      "lang": "ko"
+    },
+    {
+      "id": "UCIuDdCJXnKZb4CUzhVO-DcQ",
+      "name": "AI Coding Daily",
+      "lang": "en"
+    },
+    {
+      "id": "UC6Hk8t__Ut_C_U_BH6nKIvA",
+      "name": "AI 리터러시 강사 김숙명 | 디지털러닝연구소",
+      "lang": "ko"
+    },
+    {
+      "id": "UCVyZCjYESJUkxlsDvFzGf0w",
+      "name": "모범 AI",
+      "lang": "ko"
+    },
+    {
+      "id": "UCloXqLhp_KGhHBe1kwaL2Tg",
+      "name": "AI Agents A-Z",
+      "lang": "en"
+    },
+    {
+      "id": "UClUDlfOmOq3yg7pBSdRwBrA",
+      "name": "한국강사교육협회 대표 AI 챗GPT강사 김진희",
+      "lang": "ko"
+    },
+    {
+      "id": "UCZN-xTV6lFwfJHl6ZId_dOg",
+      "name": "Kunaal Naik | AI Agents",
+      "lang": "en"
+    },
+    {
+      "id": "UCc3-QWjpSyx7D_x7kh3TdgQ",
+      "name": "레인 | AI 바이브코딩",
+      "lang": "ko"
+    },
+    {
+      "id": "UCRQM6g7jUozla26L0qKmwAw",
+      "name": "오늘도 AI랑",
+      "lang": "ko"
+    },
+    {
+      "id": "UCIGciESvBCUvbC10vJkuD6w",
+      "name": "서울대 한범 교수의 AI 바이브코딩",
+      "lang": "ko"
+    },
+    {
+      "id": "UCL9S_mHsL0ihkXQMh80WYtg",
+      "name": "Serop | AI Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UC9ayeuN4-0rtFYIrf-xUDLw",
+      "name": "Automate with Marc | AI Automation ",
+      "lang": "en"
+    },
+    {
+      "id": "UCVwOq3A59nAIgRzU32qw0Sw",
+      "name": "사업가를 위한 AI활용법, 똑사장",
+      "lang": "ko"
+    },
+    {
+      "id": "UCpA8Z1ahuxDTlgX8mumsmvA",
+      "name": "Saketh | AI Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UCZo46NiqoWMnuJo1SxCnX0g",
+      "name": "This Week in AI",
+      "lang": "en"
+    },
+    {
+      "id": "UCY4W_6R3mnN8LDr3IjQOhFw",
+      "name": "가장 쉬운 AI 활용 개발 with Boaz",
+      "lang": "ko"
+    },
+    {
+      "id": "UCRAPX1FnLmdVrT8T7YKRMtw",
+      "name": "후츠릿 - AI 자동화로 삽질 줄여주는 개발자",
+      "lang": "ko"
+    },
+    {
+      "id": "UCNSRx3468Ee-_VSyjmKxrPQ",
+      "name": "Brennan Wells | AI Automation",
+      "lang": "en"
+    },
+    {
+      "id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "name": "Two Minute Papers",
+      "lang": "en"
+    },
+    {
+      "id": "UChpleBmo18P08aKCIgti38g",
+      "name": "Matt Wolfe",
+      "lang": "en"
+    },
+    {
+      "id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "name": "Wes Roth",
+      "lang": "en"
+    },
+    {
+      "id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "name": "AI Explained",
+      "lang": "en"
+    },
+    {
+      "id": "UCsBjURrPoezykLs9EqgamOA",
+      "name": "Fireship",
+      "lang": "en"
+    },
+    {
+      "id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "name": "Matthew Berman",
+      "lang": "en"
+    },
+    {
+      "id": "UCR9j1jqqB5Rse69wjUnbYwA",
+      "name": "All About AI",
+      "lang": "en"
+    },
+    {
+      "id": "UCPGrgwfbkjTIgPoOh2q1BAg",
+      "name": "David Ondrej",
+      "lang": "en"
+    },
+    {
+      "id": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "name": "TheAIGRID",
+      "lang": "en"
+    },
+    {
+      "id": "UCSkpTOEl_zW6b4Y7M_Prefg",
+      "name": "일잘러 장피엠",
+      "lang": "ko"
+    },
+    {
+      "id": "UCt2wAAXgm87ACiQnDHQEW6Q",
+      "name": "테디노트 TeddyNote",
+      "lang": "ko"
+    },
+    {
+      "id": "UCUpJs89fSBXNolQGOYKn0YQ",
+      "name": "노마드 코더 Nomad Coders",
+      "lang": "ko"
+    },
+    {
+      "id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+      "name": "안될공학 - IT 테크 신기술",
+      "lang": "ko"
+    },
+    {
+      "id": "UC9PB9nKYqKEx_N3KM-JVTpg",
+      "name": "빵형의 개발도상국",
+      "lang": "ko"
+    },
+    {
+      "id": "UC5Wz4fFacYuON6IKbhSa7Zw",
+      "name": "MattVidPro",
+      "lang": "en"
+    },
+    {
+      "id": "UC55ODQSvARtgSyc8ThfiepQ",
+      "name": "Sam Witteveen",
+      "lang": "en"
+    },
+    {
+      "id": "UCpV_X0VrL8-jg3t6wYGS-1g",
+      "name": "1littlecoder",
+      "lang": "en"
+    },
+    {
+      "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "name": "Greg Isenberg",
+      "lang": "en"
+    }
+  ],
+  "sections": [
+    {
+      "key": "new",
+      "label": "새 툴"
+    },
+    {
+      "key": "howto",
+      "label": "사용법"
+    },
+    {
+      "key": "automation",
+      "label": "업무 자동화"
+    },
+    {
+      "key": "coding",
+      "label": "코딩"
+    },
+    {
+      "key": "news",
+      "label": "AI 뉴스"
+    },
+    {
+      "key": "etc",
+      "label": "기타"
+    }
+  ],
+  "outletKind": "AI 영상 요약 매체",
+  "contactUrl": "https://tinalinkeom.vercel.app/",
+  "monetization": {
+    "_help": "group별 후보 목록. url은 기존 실제 제휴 링크만(nadoo-ads/ads.json). days=노출 요일(KST 0=일).",
+    "coupang": [
+      {
+        "id": "cp-keyboard",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "⌨️",
+        "title": "키보드, 손에 맞는 걸로",
+        "copy": "AI 툴은 결국 타이핑이에요. 오래 쳐도 편한 키보드를 골라 보세요.",
+        "cta": "쿠팡에서 키보드 보기"
+      },
+      {
+        "id": "cp-mouse",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🖱️",
+        "title": "마우스 하나로 작업 속도를",
+        "copy": "손목이 편한 마우스로 긴 작업 시간을 덜 피곤하게.",
+        "cta": "쿠팡에서 마우스 보기"
+      },
+      {
+        "id": "cp-monitor",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🖥️",
+        "title": "창 두 개, 모니터 하나 더",
+        "copy": "AI 창과 작업 창을 나란히 띄우면 훨씬 편해요.",
+        "cta": "쿠팡에서 모니터 보기"
+      },
+      {
+        "id": "cp-webcam",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📷",
+        "title": "화상회의 화질부터",
+        "copy": "AI 회의록도 화면과 소리가 깨끗해야 잘 정리돼요.",
+        "cta": "쿠팡에서 웹캠 보기"
+      },
+      {
+        "id": "cp-mic",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🎙️",
+        "title": "음성 입력엔 마이크",
+        "copy": "받아쓰기·음성 명령이 잘 들리게 작은 마이크 하나.",
+        "cta": "쿠팡에서 마이크 보기"
+      },
+      {
+        "id": "cp-stand",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💻",
+        "title": "노트북 거치대",
+        "copy": "화면을 눈높이로 올리면 목이 한결 편해요.",
+        "cta": "쿠팡에서 노트북 거치대 보기"
+      },
+      {
+        "id": "cp-hub",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔌",
+        "title": "USB-C 허브",
+        "copy": "모니터·키보드·충전을 케이블 하나로 정리해요.",
+        "cta": "쿠팡에서 USB 허브 보기"
+      },
+      {
+        "id": "cp-headset",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🎧",
+        "title": "집중용 헤드셋",
+        "copy": "영상 튜토리얼 따라 할 땐 소리가 또렷한 헤드셋이 좋아요.",
+        "cta": "쿠팡에서 헤드셋 보기"
+      },
+      {
+        "id": "cp-ssd",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💾",
+        "title": "외장 SSD",
+        "copy": "AI로 만든 영상·이미지, 빠른 외장 SSD에 모아 두세요.",
+        "cta": "쿠팡에서 외장 SSD 보기"
+      },
+      {
+        "id": "cp-charger",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "⚡",
+        "title": "고속 충전기",
+        "copy": "노트북과 휴대폰을 하나로 충전하는 멀티 충전기.",
+        "cta": "쿠팡에서 충전기 보기"
+      },
+      {
+        "id": "cp-book",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📘",
+        "title": "AI 활용 책 한 권",
+        "copy": "영상으로 훑고, 책으로 차분히 정리해 보세요.",
+        "cta": "쿠팡에서 AI 책 보기"
+      },
+      {
+        "id": "cp-tablet",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📱",
+        "title": "태블릿 거치대",
+        "copy": "AI 앱을 옆 화면에 세워 두고 같이 쓰기 좋아요.",
+        "cta": "쿠팡에서 태블릿 거치대 보기"
+      }
+    ],
+    "cpa": [],
+    "plan": {
+      "새 툴": [
+        "coupang"
+      ],
+      "사용법": [
+        "coupang"
+      ],
+      "업무 자동화": [
+        "coupang"
+      ],
+      "코딩": [
+        "coupang"
+      ],
+      "AI 뉴스": [
+        "coupang"
+      ],
+      "기타": [
+        "coupang"
+      ],
+      "home": [
+        "coupang"
+      ]
+    }
+  },
+  "crossLinks": [
+    {
+      "title": "나두 Ai",
+      "desc": "AI 도구 30개 사용법·가격·비교",
+      "url": "https://ai-tools-site-liart-one.vercel.app/"
+    },
+    {
+      "title": "나두Ai 캐러셀",
+      "desc": "매일 AI 캐러셀 모음",
+      "url": "https://nadoo-carousel.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · IT리뷰",
+      "desc": "IT·스마트폰 리뷰 유튜브 신호등",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · 자동차",
+      "desc": "자동차 유튜브 신호등",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · 코인",
+      "desc": "코인 유튜브 신호등",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    }
+  ],
+  "googleSiteVerification": "LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM",
+  "homeColumnAds": [
+    {
+      "id": "cp-keyboard",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "키보드, 손에 맞는 걸로",
+      "copy": "AI 툴은 결국 타이핑이에요. 오래 쳐도 편한 키보드를 골라 보세요.",
+      "cta": "쿠팡에서 키보드 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-mouse",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "마우스 하나로 작업 속도를",
+      "copy": "손목이 편한 마우스로 긴 작업 시간을 덜 피곤하게.",
+      "cta": "쿠팡에서 마우스 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-monitor",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "창 두 개, 모니터 하나 더",
+      "copy": "AI 창과 작업 창을 나란히 띄우면 훨씬 편해요.",
+      "cta": "쿠팡에서 모니터 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-webcam",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "화상회의 화질부터",
+      "copy": "AI 회의록도 화면과 소리가 깨끗해야 잘 정리돼요.",
+      "cta": "쿠팡에서 웹캠 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-mic",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "음성 입력엔 마이크",
+      "copy": "받아쓰기·음성 명령이 잘 들리게 작은 마이크 하나.",
+      "cta": "쿠팡에서 마이크 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-stand",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "노트북 거치대",
+      "copy": "화면을 눈높이로 올리면 목이 한결 편해요.",
+      "cta": "쿠팡에서 노트북 거치대 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-hub",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "USB-C 허브",
+      "copy": "모니터·키보드·충전을 케이블 하나로 정리해요.",
+      "cta": "쿠팡에서 USB 허브 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-headset",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "집중용 헤드셋",
+      "copy": "영상 튜토리얼 따라 할 땐 소리가 또렷한 헤드셋이 좋아요.",
+      "cta": "쿠팡에서 헤드셋 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-ssd",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "외장 SSD",
+      "copy": "AI로 만든 영상·이미지, 빠른 외장 SSD에 모아 두세요.",
+      "cta": "쿠팡에서 외장 SSD 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-charger",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "고속 충전기",
+      "copy": "노트북과 휴대폰을 하나로 충전하는 멀티 충전기.",
+      "cta": "쿠팡에서 충전기 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-book",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "AI 활용 책 한 권",
+      "copy": "영상으로 훑고, 책으로 차분히 정리해 보세요.",
+      "cta": "쿠팡에서 AI 책 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-tablet",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "태블릿 거치대",
+      "copy": "AI 앱을 옆 화면에 세워 두고 같이 쓰기 좋아요.",
+      "cta": "쿠팡에서 태블릿 거치대 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    }
+  ],
+  "topicName": "AI 툴",
+  "network": [
+    {
+      "id": "car",
+      "label": "자동차",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "id": "ai",
+      "label": "AI툴",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "url": "https://nadoo-traffic-realestate.vercel.app/"
+    },
+    {
+      "id": "coin",
+      "label": "코인",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    },
+    {
+      "id": "it",
+      "label": "IT리뷰",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    }
+  ],
+  "headlineRule": "툴·모델 이름 포함",
+  "slugExample": "chatgpt-agent-mode-hands-on",
+  "verdictGreen": "실제 사용 시연·결과물 비교·요금제·한계 검증·구체적 프롬프트나 워크플로처럼 바로 써먹을 정보",
+  "verdictRed": "낚시 제목('이거 하나면 끝' 류), 자기 강의·제품 홍보 위주, 알맹이 없음, 이미 아는 내용 반복",
+  "aboutGreen": "실제 사용 시연·결과물 비교·요금제·구체적인 워크플로 같은 바로 써먹을 정보가 있어요.",
+  "briefFlow": "새 툴·사용법·자동화·코딩 등 흐름",
+  "fallbackSlug": "ai-tools-news",
+  "adModelFallback": "",
+  "guessRules": [
+    [
+      "코딩|coding|cursor|claude code|vibe|바이브|개발",
+      "코딩"
+    ],
+    [
+      "자동화|automation|n8n|make\\.com|zapier|agent|에이전트",
+      "업무 자동화"
+    ],
+    [
+      "사용법|활용|tutorial|how to|가이드|강의",
+      "사용법"
+    ],
+    [
+      "출시|공개|launch|release|신기능|new",
+      "새 툴"
+    ],
+    [
+      "뉴스|news|발표",
+      "AI 뉴스"
+    ]
+  ]
+}

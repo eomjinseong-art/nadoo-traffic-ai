@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나두 신호등 · AI툴 — AI 툴 유튜브를 AI가 읽고 정리하는 영상 요약 매체</title>
+<meta name="description" content="국내외 AI 툴·생성형 AI·업무 자동화 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.">
+<meta name="keywords" content="AI 툴 추천, 챗GPT 활용, 생성형 AI, AI 자동화, AI 뉴스, AI 영상 요약, 나두">
+<meta name="google-site-verification" content="LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM">
+<link rel="canonical" href="https://nadoo-traffic-ai.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="나두 신호등 · AI툴">
+<meta property="og:title" content="나두 신호등 · AI툴">
+<meta property="og:description" content="국내외 AI 툴·생성형 AI·업무 자동화 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.">
+<meta property="og:url" content="https://nadoo-traffic-ai.vercel.app/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f3eee6">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav class="net" aria-label="나두 신호등 사이트"><a href="https://nadoo-traffic-car.vercel.app/">자동차</a><a href="https://nadoo-traffic-ai.vercel.app/" class="on" aria-current="page">AI툴</a><a href="https://nadoo-traffic-realestate.vercel.app/">부동산</a><a href="https://nadoo-traffic-coin.vercel.app/">코인</a><a href="https://nadoo-traffic-it.vercel.app/">IT리뷰</a></nav>
+<header class="top">
+  <div class="signal" role="img" aria-label="신호등: 초록 볼 만함, 노랑 요약으로 충분, 빨강 건너뛰어도 됨">
+    <button class="lamp green" data-go="green" aria-label="볼 만함"><i></i></button>
+    <button class="lamp yellow" data-go="yellow" aria-label="요약으로 충분"><i></i></button>
+    <button class="lamp red" data-go="red" aria-label="건너뛰어도 됨"><i></i></button>
+  </div>
+</header>
+
+
+<nav class="tabs" aria-label="신호등 색 선택">
+  <button data-tab="green" class="t-green">초록 <em id="t-green"></em></button>
+  <button data-tab="yellow" class="t-yellow">노랑 <em id="t-yellow"></em></button>
+  <button data-tab="red" class="t-red">빨강 <em id="t-red"></em></button>
+</nav>
+
+<main class="board" id="board">
+  <section class="col" id="col-green" data-light="green"><h2><i class="dot green"></i>볼 만함</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-yellow" data-light="yellow"><h2><i class="dot yellow"></i>요약으로 충분</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-red" data-light="red"><h2><i class="dot red"></i>건너뛰어도 됨</h2><div class="list"></div><button class="more">더 보기</button></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>나두 신호등 · AI툴</b> · 나두 — 나의 모든 일상을 AI와 함께 <span id="visits" class="visits" aria-label="방문자">👁</span></p>
+    <p>AI(Gemini)가 자막을 읽어 요약하고 신호등으로 판정해요. 자막이 없으면 영상 앞부분이나 제목·설명으로 요약해요. 판정은 참고용이에요. 영상과 썸네일의 권리는 각 채널에 있어요.</p>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="영상 보기">
+  <div class="pl-head"><b id="pl-title"></b><button id="pl-close" aria-label="닫기">✕</button></div>
+  <div class="pl-frame"><iframe id="pl-iframe" title="YouTube 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <div class="pl-body" id="pl-body"></div>
+</dialog>
+
+<script>window.__NS = "nadoo-traffic-ai"; window.__HOST = "https://nadoo-traffic-ai.vercel.app"; window.__HOME_ADS = [{"id":"cp-keyboard","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"키보드, 손에 맞는 걸로","copy":"AI 툴은 결국 타이핑이에요. 오래 쳐도 편한 키보드를 골라 보세요.","cta":"쿠팡에서 키보드 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-mouse","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"마우스 하나로 작업 속도를","copy":"손목이 편한 마우스로 긴 작업 시간을 덜 피곤하게.","cta":"쿠팡에서 마우스 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-monitor","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"창 두 개, 모니터 하나 더","copy":"AI 창과 작업 창을 나란히 띄우면 훨씬 편해요.","cta":"쿠팡에서 모니터 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-webcam","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"화상회의 화질부터","copy":"AI 회의록도 화면과 소리가 깨끗해야 잘 정리돼요.","cta":"쿠팡에서 웹캠 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-mic","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"음성 입력엔 마이크","copy":"받아쓰기·음성 명령이 잘 들리게 작은 마이크 하나.","cta":"쿠팡에서 마이크 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-stand","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"노트북 거치대","copy":"화면을 눈높이로 올리면 목이 한결 편해요.","cta":"쿠팡에서 노트북 거치대 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-hub","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"USB-C 허브","copy":"모니터·키보드·충전을 케이블 하나로 정리해요.","cta":"쿠팡에서 USB 허브 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-headset","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"집중용 헤드셋","copy":"영상 튜토리얼 따라 할 땐 소리가 또렷한 헤드셋이 좋아요.","cta":"쿠팡에서 헤드셋 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-ssd","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"외장 SSD","copy":"AI로 만든 영상·이미지, 빠른 외장 SSD에 모아 두세요.","cta":"쿠팡에서 외장 SSD 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-charger","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"고속 충전기","copy":"노트북과 휴대폰을 하나로 충전하는 멀티 충전기.","cta":"쿠팡에서 충전기 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-book","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"AI 활용 책 한 권","copy":"영상으로 훑고, 책으로 차분히 정리해 보세요.","cta":"쿠팡에서 AI 책 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-tablet","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"태블릿 거치대","copy":"AI 앱을 옆 화면에 세워 두고 같이 쓰기 좋아요.","cta":"쿠팡에서 태블릿 거치대 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"}];</script>
+<script src="/app.js" defer></script>
+</body>
+</html>
